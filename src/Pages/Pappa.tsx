@@ -11,7 +11,7 @@ export default function PagePappa() {
                     <a className="text scroll"><span></span>Skrolla</a>
                 </section>
             </div>
-            <Header />
+            <Header namn="Pappa" />
         </>
     )
 }

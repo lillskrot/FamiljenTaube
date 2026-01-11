@@ -5,7 +5,6 @@ import Leo from './Pages/Leo';
 import Linnea from './Pages/Linnea';
 import Mamma from './Pages/Mamma';
 import Pappa from './Pages/Pappa';
-import Header from './Components/Header';
 
 export default function App() {
 
